@@ -1,0 +1,16 @@
+[
+  ".github/workflows/build.yml",
+  "HOW_TO_RUN.md",
+  "README.md",
+  "lib/backend/backend.dart",
+  "lib/backend/data_list.dart",
+  "lib/backend/page_actions.dart",
+  "lib/main.dart",
+  "lib/pages/milklog_page.dart",
+  "lib/pages/milkreceived_page.dart",
+  "lib/widgets/form_controls.dart",
+  "run_mac_linux.sh",
+  "run_windows.bat",
+  "test/widget_test.dart",
+  "tool/prepare_android.dart"
+]
